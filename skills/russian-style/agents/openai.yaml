@@ -1,0 +1,6 @@
+interface:
+  display_name: "Русский стиль"
+  short_description: "Пишет и правит русский текст без канцелярита и калек"
+  default_prompt: "Use $russian-style to написать или переписать русский текст читабельно."
+policy:
+  allow_implicit_invocation: false
