@@ -15,3 +15,9 @@ npx skills add richvoronov/skills --skill russian-style
 Или скопируйте папку `skills/russian-style` в `.claude/skills/` (Claude Code) или `.agents/skills/` (Codex).
 
 Скилл вызывается только вручную: `/russian-style` в Claude Code, `$russian-style` в Codex.
+
+## Проверка
+
+```bash
+python3 -m unittest discover -s tests
+```
