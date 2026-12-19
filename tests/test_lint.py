@@ -71,6 +71,9 @@ class Finds(unittest.TestCase):
     def test_short_participle_with_agent(self):
         self.assertFinds("Формулировки выверены юристами.", "пассив", "выверены юристами")
 
+    def test_short_participle_without_aux(self):
+        self.assertFinds("Решение принято вчера.", "пассив", "принято")
+
     def test_triple(self):
         self.assertFinds("Изменение быстрое, удобное и надёжное.", "тройка", "быстрое, удобное и надёжное")
 
