@@ -1,0 +1,14 @@
+{
+  "name": "richvoronov-skills",
+  "owner": { "name": "richvoronov" },
+  "metadata": { "description": "Скиллы richvoronov для агентов" },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "Скиллы для агентов: читабельный русский текст",
+      "strict": false,
+      "skills": ["./skills/russian-style"]
+    }
+  ]
+}

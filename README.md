@@ -8,6 +8,25 @@
 
 ## Установка
 
+### Маркетплейс Claude Code
+
+Репозиторий — маркетплейс плагинов. Добавьте его и поставьте плагин:
+
+```bash
+claude plugin marketplace add richvoronov/skills
+claude plugin install skills@richvoronov-skills
+```
+
+Новые коммиты подтягиваются при старте Claude Code, если включить автообновление: `/plugin` → Marketplaces → `richvoronov-skills` → Enable auto-update. Без него обновляйте вручную:
+
+```bash
+claude plugin marketplace update richvoronov-skills
+```
+
+В плагине нет номера версии, поэтому любой коммит в `main` обновляет плагин. Скилл называется `/skills:russian-style`.
+
+### Другие клиенты
+
 ```bash
 npx skills add richvoronov/skills --skill russian-style
 ```
