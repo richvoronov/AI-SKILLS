@@ -6,9 +6,9 @@
     {
       "name": "skills",
       "source": "./",
-      "description": "Скиллы для агентов: читабельный русский текст",
+      "description": "Скиллы для агентов: читабельный русский текст, ревью AGENTS.md и CLAUDE.md",
       "strict": false,
-      "skills": ["./skills/russian-style"]
+      "skills": ["./skills/russian-style", "./skills/agents-md-review"]
     }
   ]
 }

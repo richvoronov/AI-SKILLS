@@ -1,0 +1,4 @@
+interface:
+  display_name: "AGENTS.md review"
+  short_description: "Reviews and writes instruction files for coding agents"
+  default_prompt: "Use $agents-md-review to review AGENTS.md in this repository."

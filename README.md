@@ -5,6 +5,7 @@
 | Скилл | Что делает |
 | --- | --- |
 | [russian-style](skills/russian-style/SKILL.md) | Пишет и переписывает русский текст читабельно: без канцелярита, стоп-слов и калек с английского |
+| [agents-md-review](skills/agents-md-review/SKILL.md) | Проверяет и пишет инструкции агентам — `AGENTS.md`, `CLAUDE.md` и другие: находит мёртвые пути и лишнее, ставит оценку из 10 и применяет правки с вашего согласия. Скилл на английском, отчёт — на языке пользователя |
 
 ## Установка
 
@@ -23,17 +24,18 @@ claude plugin install skills@richvoronov-skills
 claude plugin marketplace update richvoronov-skills
 ```
 
-В плагине нет номера версии, поэтому любой коммит в `main` обновляет плагин. Скилл называется `/skills:russian-style`.
+В плагине нет номера версии, поэтому любой коммит в `main` обновляет плагин. Скиллы называются `/skills:russian-style` и `/skills:agents-md-review`.
 
 ### Другие клиенты
 
 ```bash
 npx skills add richvoronov/skills --skill russian-style
+npx skills add richvoronov/skills --skill agents-md-review
 ```
 
-Или скопируйте папку `skills/russian-style` в `.claude/skills/` (Claude Code) или `.agents/skills/` (Codex).
+Или скопируйте папку скилла из `skills/` в `.claude/skills/` (Claude Code) или `.agents/skills/` (Codex).
 
-Скилл вызывается только вручную: `/russian-style` в Claude Code, `$russian-style` в Codex.
+`russian-style` вызывается только вручную: `/russian-style` в Claude Code, `$russian-style` в Codex. `agents-md-review` агент запускает и сам, когда просят проверить или написать `AGENTS.md`; ему нужен Python 3.8+.
 
 ## Проверка
 
