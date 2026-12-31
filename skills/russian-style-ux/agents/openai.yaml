@@ -1,0 +1,4 @@
+interface:
+  display_name: "Русские тексты интерфейса"
+  short_description: "Пишет и правит кнопки, ошибки, тосты, письма и пуши"
+  default_prompt: "Use $russian-style-ux to написать или исправить русскую строку интерфейса."
