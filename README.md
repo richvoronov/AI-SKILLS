@@ -42,3 +42,7 @@ npx skills add richvoronov/skills --skill agents-md-review
 ```bash
 python3 -m unittest discover -s tests
 ```
+
+## Лицензия
+
+[MIT](LICENSE) — на весь репозиторий.
